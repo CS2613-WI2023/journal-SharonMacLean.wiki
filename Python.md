@@ -45,13 +45,16 @@ list.append(item)     # adds item to end of list
 list.insert(i, item)  # adds item to specific position in the list
 ```
 
+References:
+[Python Docs - Lists](https://docs.python.org/3/tutorial/datastructures.html#)
+[W3Schools - Lists](https://www.w3schools.com/python/python_lists.asp)
 
 Tuples:
 
 
 Dictionaries: 
 
-The dictionary data structure stores data as a value paired with a _unique_ key. [W3Schools - Dictionaries](https://www.w3schools.com/python/python_dictionaries.asp)
+The dictionary data structure stores data as a value paired with a _unique_ key. 
 
 The values in a dictionary are changeable. The values in one dictionary can be different data types.
 
@@ -86,12 +89,13 @@ for item in dict.items():
     # do something with dictionary contents
 ```
 
-
+References:
+[W3Schools - Dictionaries](https://www.w3schools.com/python/python_dictionaries.asp)
 
 ### Libraries:
 csv library:
 
-The csv library provides support for reading and writing to csv files. Reference: [GeeksForGeeks - Python csv files](https://www.geeksforgeeks.org/working-csv-files-python/)
+The csv library provides support for reading and writing to csv files.
 
 Reading: 
 
@@ -118,6 +122,8 @@ csvreader = csv.writer(csvfile)     # create csv writer object
 csvwriter.writerow([1,2,3,4])       # write 1D array to csv file
 csvwriter.writerows([[1,2,3,4],[5,6,7,8],[9,10,11,12]])   # write 2D array to csv file
 ```
+
+Reference: [GeeksForGeeks - Python csv files](https://www.geeksforgeeks.org/working-csv-files-python/)
 
 ## Supported Paradigms
 
