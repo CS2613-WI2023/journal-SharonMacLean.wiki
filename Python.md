@@ -1,10 +1,61 @@
 ## Syntax & Semantics
 
-Python relies on line intention to identify code structure. 
+## Syntax:
+Python uses the following syntax: 
+
+1. new line to separate statements (v.s. other languages commonly use semi-colons)
+```
+x = 4
+y = 5
+```
+2. colons and line indentation to group multiple statements into a code block (other languages commonly use braces)
+``` 
+if x > 3:
+    print()
+    x = 0
+```
+
+### Semantics:
+
+
 
 ## Data Structures & Libraries
 
 ### Data Structures:
+
+Dictionaries: 
+
+The dictionary data structure stores data as a value paired with a _unique_ key. [W3Schools - Dictionaries](https://www.w3schools.com/python/python_dictionaries.asp)
+
+The values in a dictionary are changeable. The values in one dictionary can be different data types.
+The unique key is used to access the desired value.
+
+To create an empty dictionary:
+```
+dict = {}    # empty dictionary
+```
+
+To initialize a dictionary with items:
+```
+dict = {
+   "cat": "Mowgli",
+   "year": 1975
+   "costs": [1,2,3,4,5]
+}
+```
+
+The items() method can be used to retrieve a list version of the dictionary. The list contains the key-value pairs as tuples.
+```
+items = dict.items()   # [('cat', 'Mowgli'), ('year', 1975), ('costs', [1,2,3,4,5])]
+```
+
+All of the dictionary key-value pairs can then be iterated over since .items() returns a list.
+```
+for item in dict.items():
+    # do something with dictionary contents
+```
+
+
 
 ### Libraries:
 csv library:
