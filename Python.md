@@ -23,12 +23,27 @@ if x > 3:
 
 ### Data Structures:
 
+Lists:
+
+Lists are an ordered data structure that can hold zero or multiple items. A list can contain another list as one of it's items. The contents of a list can be changed after initialization. Since a list is ordered, the list items are numbered. The items do not have to be unique and do not have to be the same type.
+
+List initialization:
+```
+empty_list = []
+list = [4, car, "test]
+```
+
+The length of a list
+
+
+Tuples:
+
+
 Dictionaries: 
 
 The dictionary data structure stores data as a value paired with a _unique_ key. [W3Schools - Dictionaries](https://www.w3schools.com/python/python_dictionaries.asp)
 
 The values in a dictionary are changeable. The values in one dictionary can be different data types.
-The unique key is used to access the desired value.
 
 To create an empty dictionary:
 ```
@@ -42,6 +57,12 @@ dict = {
    "year": 1975
    "costs": [1,2,3,4,5]
 }
+```
+
+The unique key is used to access the desired value.
+```
+if "cat" in dict:        # check if cat key exists in dictionary before attempting access, otherwise an exception will be thrown
+    print(dict["cat"])   # displays Mowgli
 ```
 
 The items() method can be used to retrieve a list version of the dictionary. The list contains the key-value pairs as tuples.
