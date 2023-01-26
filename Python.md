@@ -155,7 +155,9 @@ Dynamically typed: The programmer does not need to declare a type when creating 
 Strongly typed: Operations can only be performed on certain variable types. 
 
 References: 
+
 [Future Learn - Python typing](https://www.futurelearn.com/info/courses/python-in-hpc/0/steps/65121#:~:text=Python%20is%20both%20a%20strongly,is%20determined%20only%20during%20runtime.)
+
 [Towards Data Science - Python Inheritance](https://towardsdatascience.com/understand-inheritance-in-python-74f8e3025f3c)
 
 
