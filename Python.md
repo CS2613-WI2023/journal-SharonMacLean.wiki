@@ -30,10 +30,20 @@ Lists are an ordered data structure that can hold zero or multiple items. A list
 List initialization:
 ```
 empty_list = []
-list = [4, car, "test]
+list = [4, car, "test"]   # list can hold items of various types
 ```
 
-The length of a list
+The length of a list can be found as follows:
+```
+print(len(list))  # displays 3
+```
+
+Many built in functions are available, such as the following:
+```
+list.sort(list)       # sorts the list items
+list.append(item)     # adds item to end of list
+list.insert(i, item)  # adds item to specific position in the list
+```
 
 
 Tuples:
