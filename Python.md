@@ -1,4 +1,4 @@
-## Syntax & Semantics
+# Syntax & Semantics
 
 ## Syntax:
 Python uses the following syntax: 
@@ -15,15 +15,15 @@ if x > 3:
     x = 0
 ```
 
-### Semantics:
+## Semantics:
 
 
 
-## Data Structures & Libraries
+# Data Structures & Libraries
 
-### Data Structures:
+## Data Structures:
 
-Lists:
+### Lists:
 
 Lists are an ordered data structure that can hold zero or multiple items. A list can contain another list as one of it's items. The contents of a list can be changed after initialization. Since a list is ordered, the list items can be accessed by their index. The items do not have to be unique and do not have to be the same type.
 
@@ -53,7 +53,7 @@ References:
 [Python Docs - Lists](https://docs.python.org/3/tutorial/datastructures.html#)
 [W3Schools - Lists](https://www.w3schools.com/python/python_lists.asp)
 
-Tuples:
+### Tuples:
 
 Tuples are an ordered data structure that can hold zero or multiple items. The contents of a tuple CANNOT be changed after initialization (immutable). Since a tuple is ordered, the tuple items can be accessed by their index. The items do not have to be unique and do not have to be the same type.
 
@@ -67,7 +67,7 @@ print(tuple[1])      # displays "apple"
 References:
 [W3Schools - Tuples](https://www.w3schools.com/python/python_tuples.asp)
 
-Dictionaries: 
+### Dictionaries: 
 
 The dictionary data structure stores data as a value paired with a _unique_ key. 
 
@@ -107,12 +107,12 @@ for item in dict.items():
 References:
 [W3Schools - Dictionaries](https://www.w3schools.com/python/python_dictionaries.asp)
 
-### Libraries:
-csv library:
+## Libraries:
+### csv library:
 
 The csv library provides support for reading and writing to csv files.
 
-Reading: 
+**Reading:** 
 
 To read from a csv file, open the desired file in read mode. 
 Create a csvreader object by calling the csv.reader() method with the file object as the input. The csvreader object enables easily access the populated rows in the file, through use of next() or a for loop iterator.
@@ -126,7 +126,7 @@ for row in csvreader:            # iterate through all rows in csv file
     print(row)
 ```
 
-Writing: 
+**Writing:**
 
 To write to a csv file, open the desired file in write mode.
 Create a csvwriter object (similar to the above case). 1-dimensional lists can then be written to the csv file by calling writerow() and passing the list as input. 2-dimensional lists can be written to the csv file by calling writerows().
@@ -140,6 +140,8 @@ csvwriter.writerows([[1,2,3,4],[5,6,7,8],[9,10,11,12]])   # write 2D array to cs
 
 Reference: [GeeksForGeeks - Python csv files](https://www.geeksforgeeks.org/working-csv-files-python/)
 
-## Supported Paradigms
+# Supported Paradigms
 
-## Under-the-hood
+
+
+# Under-the-hood
