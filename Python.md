@@ -142,22 +142,31 @@ Reference: [GeeksForGeeks - Python csv files](https://www.geeksforgeeks.org/work
 
 # Supported Paradigms
 
+## Programming Paradigm:
+
 Python supports the following paradigms:
 1. Procedural
 2. Object Oriented
        * Single inheritance and multiple inheritance are supported. In addition, every variable in python is an object.
 3. Functional
 
+
+## Types:
+
 Python does have types. It is dynamically typed and strongly typed. 
 
-Dynamically typed: The programmer does not need to declare a type when creating a variable. The variable type is determined at run time by the type of the value assigned to it. The variable type can also change.
+* Dynamically typed: The programmer does not need to declare a type when creating a variable. The variable type is determined at run time by the type of the value assigned to it. The variable type can also change.
+* Strongly typed: Operations can only be performed on certain variable types. 
 
-Strongly typed: Operations can only be performed on certain variable types. 
+## Passing variables:
+Python passes by reference. The passed object reflects changes if it is a mutable object.
 
 References: 
 
 [Future Learn - Python typing](https://www.futurelearn.com/info/courses/python-in-hpc/0/steps/65121#:~:text=Python%20is%20both%20a%20strongly,is%20determined%20only%20during%20runtime.)
+
 [Towards Data Science - Python Inheritance](https://towardsdatascience.com/understand-inheritance-in-python-74f8e3025f3c)
 
+[Tutorials Teacher - Pass by Reference](https://www.tutorialsteacher.com/articles/how-to-pass-value-by-reference-in-python)
 
 # Under-the-hood
