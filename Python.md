@@ -161,7 +161,7 @@ Python does have types. It is dynamically typed and strongly typed.
 ## Passing variables:
 Python passes by reference. The passed object reflects changes if it is a mutable object.
 
-### References: 
+## References: 
 
 [Future Learn - Python typing](https://www.futurelearn.com/info/courses/python-in-hpc/0/steps/65121#:~:text=Python%20is%20both%20a%20strongly,is%20determined%20only%20during%20runtime.)
 
