@@ -25,7 +25,9 @@ if x > 3:
 
 Lists:
 
-Lists are an ordered data structure that can hold zero or multiple items. A list can contain another list as one of it's items. The contents of a list can be changed after initialization. Since a list is ordered, the list items are numbered. The items do not have to be unique and do not have to be the same type.
+Lists are an ordered data structure that can hold zero or multiple items. A list can contain another list as one of it's items. The contents of a list can be changed after initialization. Since a list is ordered, the list items can be accessed by their index. The items do not have to be unique and do not have to be the same type.
+
+The index begins at 0.
 
 List initialization:
 ```
@@ -45,12 +47,25 @@ list.append(item)     # adds item to end of list
 list.insert(i, item)  # adds item to specific position in the list
 ```
 
+Lists can easily be used to implement stacks and queues through the built-in functions (ex. append(), pop(), etc)
+
 References:
 [Python Docs - Lists](https://docs.python.org/3/tutorial/datastructures.html#)
 [W3Schools - Lists](https://www.w3schools.com/python/python_lists.asp)
 
 Tuples:
 
+Tuples are an ordered data structure that can hold zero or multiple items. The contents of a tuple CANNOT be changed after initialization (immutable). Since a tuple is ordered, the tuple items can be accessed by their index. The items do not have to be unique and do not have to be the same type.
+
+The index begins at 0.
+
+```
+tuple = (4, "apple", "banana")
+print(tuple[1])      # displays "apple"
+```
+
+References:
+[W3Schools - Tuples](https://www.w3schools.com/python/python_tuples.asp)
 
 Dictionaries: 
 
