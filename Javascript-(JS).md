@@ -2,20 +2,22 @@
 
 ## Popularity
 
-StackOverflow states that Javascript is the most commonly used programming language at 69.8%(https://insights.stackoverflow.com/survey/2018/).
+StackOverflow states that Javascript is the most commonly used programming language at 69.8% [StackOverflow Survey](https://insights.stackoverflow.com/survey/2018/).
 
 ## Uses
 
-Use cases (https://www.hackreactor.com/blog/what-is-javascript-used-for):
+Use cases [HackReactor](https://www.hackreactor.com/blog/what-is-javascript-used-for):
 1. Websites: 
     * This is the main use case. Javascript adds interactivity to web pages
 2. Web servers:
     * Node.js
 3. Game development
 
-Javascript can run in your browser (client side) or on a server using Node.js. Client side is the most common use case (https://www.springboard.com/blog/data-science/history-of-javascript/).
+Javascript can run in your browser (client side) or on a server using Node.js. Client side is the most common use case [Springboard](https://www.springboard.com/blog/data-science/history-of-javascript/).
 
-As the name indicates, it is a scripting language. It is interpreted into machine level code at runtime (https://www.springboard.com/blog/data-science/history-of-javascript/).
+As the name indicates, it is a scripting language. It is interpreted into machine level code at runtime [Springboard](https://www.springboard.com/blog/data-science/history-of-javascript/). It is not compiled into bytecode before execution. However, modern browsers compile Javascript to bytecode using Just-In-Time compilation ([Stanford](https://web.stanford.edu/class/cs98si/slides/overview.html#:~:text=JavaScript%20is%20an%20interpreted%20language,machine%20understands%20and%20can%20execute.).
+
+Javascript applications can run on all devices, cross platform (https://web.stanford.edu/class/cs98si/slides/overview.html#:~:text=JavaScript%20is%20an%20interpreted%20language,machine%20understands%20and%20can%20execute.).
 
 # Syntax & Semantics
 
@@ -42,6 +44,14 @@ References:
 
 ## Types:
 
+Javascript is a weakly dynamically typed language.
+* Dynamically typed: The programmer does not need to declare a type when creating a variable. The variable type is determined at run time by the type of the value assigned to it. The variable type can also change.
+
+Typescript is a variation that is statically typed (data types are checked before program execution).
+
+References:
+* https://dev.to/kozlovzxc/js-interview-in-2-minutes-static-vs-dynamic-typing-2d5k
+
 ## Passing variables:
 
-## References:
+
