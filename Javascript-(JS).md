@@ -1,4 +1,10 @@
-# Uses
+# Background
+
+## Popularity
+
+StackOverflow states that Javascript is the most commonly used programming language at 69.8%(https://insights.stackoverflow.com/survey/2018/).
+
+## Uses
 
 Use cases (https://www.hackreactor.com/blog/what-is-javascript-used-for):
 1. Websites: 
@@ -10,12 +16,6 @@ Use cases (https://www.hackreactor.com/blog/what-is-javascript-used-for):
 Javascript can run in your browser (client side) or on a server using Node.js. Client side is the most common use case (https://www.springboard.com/blog/data-science/history-of-javascript/).
 
 As the name indicates, it is a scripting language. It is interpreted into machine level code at runtime (https://www.springboard.com/blog/data-science/history-of-javascript/).
-# History
-
-
-# Popularity
-
-StackOverflow states that Javascript is the most commonly used programming language at 69.8%(https://insights.stackoverflow.com/survey/2018/).
 
 # Syntax & Semantics
 
