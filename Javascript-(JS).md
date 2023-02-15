@@ -54,4 +54,11 @@ References:
 
 ## Passing variables:
 
+Function arguments are passed by value. Changes to an argument does not change the parameter's original value. 
+
+Objects act like they are passed by reference. Changes to an object property change the property's original value.
+
+References: 
+[w3schools](https://www.w3schools.com/js/js_function_parameters.asp)
+https://www.javascripttutorial.net/javascript-pass-by-value/#:~:text=In%20JavaScript%2C%20all%20function%20arguments,variables%20outside%20of%20the%20function.
 
