@@ -20,8 +20,6 @@ Javascript applications can run on all devices, cross platform (https://web.stan
 
 # Syntax & Semantics
 
-## Syntax:
-
 Javascript uses semicolons to separate statements. Semicolons can technically be omitted when a statement is on it's own line, however semicolons are always recommended for clarity. 
 
 It is case sensitive.
@@ -36,7 +34,7 @@ if (3 > 5) {
 
 Reference: https://www.javascripttutorial.net/javascript-syntax/
 
-### Comments:
+## Comments:
 
 Single line comments are created with: `// text`.
 Multi line comments are created with:
@@ -48,7 +46,7 @@ Multi line comments are created with:
 
 Reference: [TutorialsPoint](https://www.tutorialspoint.com/javascript/javascript_syntax.htm)
 
-### Variables:
+## Variables:
 
 Variable names should be written in camelCase ([Daniel JS Syntax](https://danielpuiatti.com/javascript-basics-syntax-semantics-and-best-practices/)).
 
@@ -172,6 +170,24 @@ testArray.filter();   // filter the array elements
 testArray.sort();     // sort the array
 ```
 Reference: https://www.w3schools.com/js/js_arrays.asp
+
+## Libraries
+
+### File System Module
+
+The file system module allows you to interact with files. An example is shown below:
+
+![](https://user-images.githubusercontent.com/80274113/219254063-c526c5d9-7f99-4be1-901d-acd4a7d826a4.png)
+
+Reference: https://nodejs.dev/en/learn/reading-files-with-nodejs/
+
+### Prompt Sync Module
+
+The prompt sync module can be installed through node.js. This module allows you to easily prompt users and collect user input.
+
+![](https://user-images.githubusercontent.com/80274113/219254391-e6027b7f-949d-411f-88f5-874f59e8ba79.png)
+
+Reference: https://www.codecademy.com/article/getting-user-input-in-node-js
 
 # Supported Paradigms
 
