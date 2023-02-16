@@ -2,7 +2,7 @@
 
 ## Popularity
 
-StackOverflow states that Javascript is the most commonly used programming language at 69.8% [StackOverflow Survey](https://insights.stackoverflow.com/survey/2018/).
+StackOverflow states that Javascript is the most commonly used programming language at 69.8% ([StackOverflow Survey](https://insights.stackoverflow.com/survey/2018/)).
 
 ## Uses
 
