@@ -50,6 +50,8 @@ Reference: [TutorialsPoint](https://www.tutorialspoint.com/javascript/javascript
 
 ### Variables:
 
+Variable names should be written in camelCase ([Daniel JS Syntax](https://danielpuiatti.com/javascript-basics-syntax-semantics-and-best-practices/)).
+
 The following keywords can be used to declare variables:
 1. var
 2. let
