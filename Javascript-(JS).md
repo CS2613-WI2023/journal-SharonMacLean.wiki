@@ -47,6 +47,15 @@ A variable declared with const cannot be updated  or redeclared. The only except
 Reference:
 * https://www.freecodecamp.org/news/var-let-and-const-whats-the-difference/
 
+## Arrow Functions:
+
+Arrow functions allow for more concise code with shorter syntax.
+
+<img width="189" alt="image" src="https://user-images.githubusercontent.com/80274113/219245395-1dd7ec9c-1f7b-4b2f-906b-c497368e4d3e.png">
+
+Reference: 
+* https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Functions/Arrow_functions
+
 # Supported Paradigms
 
 ## Programming Paradigms:
