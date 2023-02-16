@@ -218,7 +218,7 @@ The axios client module can be installed through node.js. This module helps make
 
 Example from the [Google Translate API](https://rapidapi.com/googlecloud/api/google-translate1):
 
-![](https://user-images.githubusercontent.com/80274113/219256171-f6347d26-35f6-490a-a969-1092ae420aad.pn)
+![](https://user-images.githubusercontent.com/80274113/219256171-f6347d26-35f6-490a-a969-1092ae420aad.png)
 
 # Supported Paradigms
 
