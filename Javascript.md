@@ -212,6 +212,14 @@ The prompt sync module can be installed through node.js. This module allows you 
 
 Reference: https://www.codecademy.com/article/getting-user-input-in-node-js
 
+### Axios Module
+
+The axios client module can be installed through node.js. This module helps make HTTP requests. It uses promises to return results. It provides support query parameters, JSON, timeouts, etc (([Axio Docs](https://axios-http.com/docs/intro)).
+
+Example from the [Google Translate API](https://rapidapi.com/googlecloud/api/google-translate1):
+
+![](https://user-images.githubusercontent.com/80274113/219256171-f6347d26-35f6-490a-a969-1092ae420aad.pn)
+
 # Supported Paradigms
 
 ## Programming Paradigms:
