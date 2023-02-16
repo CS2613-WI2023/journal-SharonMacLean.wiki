@@ -6,7 +6,7 @@ StackOverflow states that Javascript is the most commonly used programming langu
 
 ## Uses
 
-Use cases [HackReactor](https://www.hackreactor.com/blog/what-is-javascript-used-for):
+Use cases ([HackReactor](https://www.hackreactor.com/blog/what-is-javascript-used-for)):
 1. Websites: 
     * This is the main use case. Javascript adds interactivity to web pages
 2. Web servers:
@@ -70,6 +70,14 @@ A variable declared with const cannot be updated  or redeclared. The only except
 
 Reference:
 * https://www.freecodecamp.org/news/var-let-and-const-whats-the-difference/
+
+## Print output
+
+The function console.log can be used to print output to the terminal or browser console, depending on the use case.
+
+```javascript
+console.log("Hello World!);
+```
 
 ## Arrow Functions:
 
