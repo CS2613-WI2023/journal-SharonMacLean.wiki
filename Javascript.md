@@ -34,6 +34,8 @@ if (3 > 5) {
 }
 ```
 
+Reference: https://www.javascripttutorial.net/javascript-syntax/
+
 ### Comments:
 
 Single line comments are created with: `// text`.
