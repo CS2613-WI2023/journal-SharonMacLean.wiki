@@ -22,6 +22,31 @@ Javascript applications can run on all devices, cross platform (https://web.stan
 
 ## Syntax:
 
+### Variables:
+
+The following keywords can be used to declare variables:
+1. var
+2. let
+3. const
+
+Variables declared with var and let can have their values updated. The var and let keywords differ in the following way:
+
+Variables declared with var can be redeclared, the following is permissible:
+```
+var fruit = 'tomato';
+var fruit = 'banana';
+```
+let is preferred over var. Variables declared with let cannot be redeclared. The following would produce an error:
+```
+letfruit = 'tomato';
+letfruit = 'banana';
+```
+
+A variable declared with const cannot be updated  or redeclared. The only exception is objects declared with const, in that case the object properties can be updated (but a new object cannot be assigned).
+
+Reference:
+* https://www.freecodecamp.org/news/var-let-and-const-whats-the-difference/
+
 # Supported Paradigms
 
 ## Programming Paradigms:
