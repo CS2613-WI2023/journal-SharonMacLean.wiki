@@ -38,8 +38,8 @@ var fruit = 'banana';
 ```
 let is preferred over var. Variables declared with let cannot be redeclared. The following would produce an error:
 ```
-letfruit = 'tomato';
-letfruit = 'banana';
+let fruit = 'tomato';
+let fruit = 'banana';
 ```
 
 A variable declared with const cannot be updated  or redeclared. The only exception is objects declared with const, in that case the object properties can be updated (but a new object cannot be assigned).
