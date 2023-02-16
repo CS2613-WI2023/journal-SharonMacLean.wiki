@@ -1,22 +1,6 @@
-# Background
-
-## Popularity
+# Popularity
 
 StackOverflow states that Javascript is the most commonly used programming language at 69.8% ([StackOverflow Survey](https://insights.stackoverflow.com/survey/2018/)).
-
-## Uses
-
-Use cases ([HackReactor](https://www.hackreactor.com/blog/what-is-javascript-used-for)):
-1. Websites: 
-    * This is the main use case. Javascript adds interactivity to web pages
-2. Web servers:
-    * Node.js
-3. Game development
-
-Javascript can run in your browser (client side) or on a server using Node.js. Client side is the most common use case [Springboard](https://www.springboard.com/blog/data-science/history-of-javascript/).
-
-
-Javascript applications can run on all devices, cross platform (https://web.stanford.edu/class/cs98si/slides/overview.html#:~:text=JavaScript%20is%20an%20interpreted%20language,machine%20understands%20and%20can%20execute.).
 
 # Syntax & Semantics
 
@@ -269,12 +253,18 @@ https://www.javascripttutorial.net/javascript-pass-by-value/#:~:text=In%20JavaSc
 
 As the name indicates, it is a scripting language. It is interpreted into machine level code at runtime [Springboard](https://www.springboard.com/blog/data-science/history-of-javascript/). It is not compiled into bytecode before execution. However, modern browsers compile Javascript to bytecode using Just-In-Time compilation ([Stanford](https://web.stanford.edu/class/cs98si/slides/overview.html#:~:text=JavaScript%20is%20an%20interpreted%20language,machine%20understands%20and%20can%20execute.).
 
-## Memory Management
+## Uses
 
-how is memory managed
-do you have direct access to memory
+Use cases ([HackReactor](https://www.hackreactor.com/blog/what-is-javascript-used-for)):
+1. Websites: 
+    * This is the main use case. Javascript adds interactivity to web pages
+2. Web servers:
+    * Node.js
+3. Game development
 
-## How good is it at interfacing with other languages
+Javascript can run in your browser (client side) or on a server using Node.js. Client side is the most common use case [Springboard](https://www.springboard.com/blog/data-science/history-of-javascript/).
+
+Javascript applications can run on all devices, cross platform ([Stanford Devices](https://web.stanford.edu/class/cs98si/slides/overview.html#:~:text=JavaScript%20is%20an%20interpreted%20language,machine%20understands%20and%20can%20execute.)).
 
 
 
