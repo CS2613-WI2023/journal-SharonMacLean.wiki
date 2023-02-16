@@ -36,7 +36,11 @@ Imperative:
 1. Procedural Programming
 2. Object Oriented Programming
     * code based on objects classes/instances
-    * inheritance is supported.
+    * single inheritance is supported ([Mozilla](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Inheritance_and_the_prototype_chain).
+         * objects can inherit from another object called a prototype. 
+         * an object can only link to a single prototype object.
+         * a prototype chain is formed when a prototype object links to another prototype object. The original object in the chain has a link value of null.
+         * prototype links can change at runtime
 
 References: 
 * https://dev.to/alamin__yusuf/paradigms-in-javascript-1m31
