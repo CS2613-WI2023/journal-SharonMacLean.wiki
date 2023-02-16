@@ -90,6 +90,29 @@ Arrow functions allow for more concise code with shorter syntax.
 Reference: 
 * https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Functions/Arrow_functions
 
+## Asynchronous functionality
+
+Asynchronous functions can be declared as shown below. Async functions return promises.
+
+```javascript
+async function asyncFunctionName(){
+...
+};
+```
+
+The keyword await can be used to wait for a promise to reach resolution or rejection. The keyword await can only be used in async functions.
+
+```javascript
+const val = await aysncfunctionName();
+```
+
+Multiple promises can be waited for using Promise.all:
+```javascript
+let results = await Promise.all([promise1, promise2, ... promiseN]);
+```
+
+Reference: https://javascript.info/async-await
+
 # Data Structures and Libraries
 
 ## Data Structures
