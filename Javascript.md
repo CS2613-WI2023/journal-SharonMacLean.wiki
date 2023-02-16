@@ -139,6 +139,15 @@ class ClassName {
 
 ```
 
+A class can inherit from another class using the extends keyword (([W3Schools JS Inheritance](https://www.w3schools.com/js/js_class_inheritance.asp)):
+```javascript
+class ClassName1 extends ClassName2 {
+   ....
+}
+```
+
+References:
+* https://www.w3schools.com/js/js_classes.asp
 
 ### Arrays
 
