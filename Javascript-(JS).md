@@ -22,6 +22,28 @@ Javascript applications can run on all devices, cross platform (https://web.stan
 
 ## Syntax:
 
+Javascript uses semicolons to separate statements. Semicolons can technically be omitted when a statement is on it's own line, however semicolons are always recommended for clarity. 
+
+It is case sensitive.
+
+Braces are used to group statements into code blocks:
+
+```javascript
+if (3 > 5) {
+    console.log("Yes);
+}
+```
+
+### Comments:
+
+Single line comments are created with: `// text`.
+Multi line comments are created with:
+```/* text....
+      text...
+   */```
+
+Reference: [TutorialsPoint](https://www.tutorialspoint.com/javascript/javascript_syntax.htm)
+
 ### Variables:
 
 The following keywords can be used to declare variables:
