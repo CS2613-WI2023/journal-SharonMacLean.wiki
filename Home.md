@@ -1,7 +1,7 @@
 # Welcome to Sharon's Journal Wiki!
 
 ## [Python](Python)
-## JavaScript
+## [Javascript](JavaScript)
 ## Racket
 ## Matlab/Octave
 
