@@ -92,6 +92,44 @@ Arrow functions allow for more concise code with shorter syntax.
 Reference: 
 * https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Functions/Arrow_functions
 
+# Data Structures and Libraries
+
+## Data Structures
+
+### Objects
+
+Objects are a non-ordered data structure that can hold zero to multiple items. Objects used named string indexes to identify properties. The properties can hold any type of item. Objects can have get, set, constructor and custom methods.
+
+Object initialization:
+```javascript
+```
+
+Reference: https://www.w3schools.com/js/js_objects.asp
+
+### Arrays
+
+Arrays are an ordered data structure that can hold zero to multiple items. Arrays are a special type of object with numbered indexes. The contents of an array can be changed after initialization. Since an array is ordered, the array items can be accessed by their index. The items do not have to be unique and do not have to be the same type. Objects can be stored in arrays.
+
+The index begins at 0.
+
+Array initialization:
+
+```javascript
+const empty_array = [];
+const array = [4, car, "test"];   # array can hold items of various types
+const array = new Array(4, car, "test");   # array can hold items of various types
+```
+
+Some built-in array methods:
+```javascript
+testArray.length;     // num of elements
+testArray.push(element) // add new element to the end of the array
+testArray.forEach();  // iterate over array
+testArray.filter();   // filter the array elements
+testArray.sort();     // sort the array
+```
+Reference: https://www.w3schools.com/js/js_arrays.asp
+
 # Supported Paradigms
 
 ## Programming Paradigms:
