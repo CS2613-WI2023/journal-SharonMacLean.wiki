@@ -15,7 +15,6 @@ Use cases [HackReactor](https://www.hackreactor.com/blog/what-is-javascript-used
 
 Javascript can run in your browser (client side) or on a server using Node.js. Client side is the most common use case [Springboard](https://www.springboard.com/blog/data-science/history-of-javascript/).
 
-As the name indicates, it is a scripting language. It is interpreted into machine level code at runtime [Springboard](https://www.springboard.com/blog/data-science/history-of-javascript/). It is not compiled into bytecode before execution. However, modern browsers compile Javascript to bytecode using Just-In-Time compilation ([Stanford](https://web.stanford.edu/class/cs98si/slides/overview.html#:~:text=JavaScript%20is%20an%20interpreted%20language,machine%20understands%20and%20can%20execute.).
 
 Javascript applications can run on all devices, cross platform (https://web.stanford.edu/class/cs98si/slides/overview.html#:~:text=JavaScript%20is%20an%20interpreted%20language,machine%20understands%20and%20can%20execute.).
 
@@ -65,4 +64,19 @@ Objects act like they are passed by reference. Changes to an object property cha
 References: 
 * [w3schools](https://www.w3schools.com/js/js_function_parameters.asp)
 https://www.javascripttutorial.net/javascript-pass-by-value/#:~:text=In%20JavaScript%2C%20all%20function%20arguments,variables%20outside%20of%20the%20function.
+
+# Under the Hood
+
+## Script or Program?
+
+As the name indicates, it is a scripting language. It is interpreted into machine level code at runtime [Springboard](https://www.springboard.com/blog/data-science/history-of-javascript/). It is not compiled into bytecode before execution. However, modern browsers compile Javascript to bytecode using Just-In-Time compilation ([Stanford](https://web.stanford.edu/class/cs98si/slides/overview.html#:~:text=JavaScript%20is%20an%20interpreted%20language,machine%20understands%20and%20can%20execute.).
+
+## Memory Management
+
+how is memory managed
+do you have direct access to memory
+
+## How good is it at interfacing with other languages
+
+
 
