@@ -115,6 +115,31 @@ testObj.methodToCall();
 
 Reference: https://www.w3schools.com/js/js_objects.asp
 
+### Classes
+
+Classes can be used to define a reusable template for objects. The keyword this is used to refer to the instance of the class.
+
+General Syntax:
+```javascript
+const obj = ClassName(arg1, arg2); // create object using class definition
+
+class ClassName {
+    
+    constructor(arg1, arg2) {
+        this.property1 = arg1;
+        this.property2 = arg2;
+    }
+    
+    method1() {
+    };
+    
+    method2() {
+    };
+}
+
+```
+
+
 ### Arrays
 
 Arrays are an ordered data structure that can hold zero to multiple items. Arrays are a special type of object with numbered indexes. The contents of an array can be changed after initialization. Since an array is ordered, the array items can be accessed by their index. The items do not have to be unique and do not have to be the same type. Objects can be stored in arrays.
