@@ -36,7 +36,7 @@ Imperative:
 1. Procedural Programming
 2. Object Oriented Programming
     * code based on objects classes/instances
-    * single inheritance is supported ([Mozilla](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Inheritance_and_the_prototype_chain).
+    * single inheritance is supported ([Mozilla])(https://developer.mozilla.org/en-US/docs/Web/JavaScript/Inheritance_and_the_prototype_chain).
          * objects can inherit from another object called a prototype. 
          * an object can only link to a single prototype object.
          * a prototype chain is formed when a prototype object links to another prototype object. The original object in the chain has a link value of null.
@@ -63,6 +63,6 @@ Function arguments are passed by value. Changes to an argument does not change t
 Objects act like they are passed by reference. Changes to an object property change the property's original value.
 
 References: 
-[w3schools](https://www.w3schools.com/js/js_function_parameters.asp)
+* [w3schools](https://www.w3schools.com/js/js_function_parameters.asp)
 https://www.javascripttutorial.net/javascript-pass-by-value/#:~:text=In%20JavaScript%2C%20all%20function%20arguments,variables%20outside%20of%20the%20function.
 
