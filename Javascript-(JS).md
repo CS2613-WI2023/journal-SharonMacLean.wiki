@@ -38,9 +38,11 @@ if (3 > 5) {
 
 Single line comments are created with: `// text`.
 Multi line comments are created with:
-```/* text....
-      text...
-   */```
+```javascript
+/* text....
+   text...
+*/
+```
 
 Reference: [TutorialsPoint](https://www.tutorialspoint.com/javascript/javascript_syntax.htm)
 
@@ -54,12 +56,12 @@ The following keywords can be used to declare variables:
 Variables declared with var and let can have their values updated. The var and let keywords differ in the following way:
 
 Variables declared with var can be redeclared, the following is permissible:
-```
+```javascript
 var fruit = 'tomato';
 var fruit = 'banana';
 ```
 let is preferred over var. Variables declared with let cannot be redeclared. The following would produce an error:
-```
+```javascript
 let fruit = 'tomato';
 let fruit = 'banana';
 ```
@@ -73,7 +75,7 @@ Reference:
 
 Arrow functions allow for more concise code with shorter syntax.
 
-<img width="189" alt="image" src="https://user-images.githubusercontent.com/80274113/219245395-1dd7ec9c-1f7b-4b2f-906b-c497368e4d3e.png">
+![](https://user-images.githubusercontent.com/80274113/219245395-1dd7ec9c-1f7b-4b2f-906b-c497368e4d3e.png)
 
 Reference: 
 * https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Functions/Arrow_functions
