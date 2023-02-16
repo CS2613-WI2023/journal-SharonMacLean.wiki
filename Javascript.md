@@ -98,10 +98,19 @@ Reference:
 
 ### Objects
 
-Objects are a non-ordered data structure that can hold zero to multiple items. Objects used named string indexes to identify properties. The properties can hold any type of item. Objects can have get, set, constructor and custom methods.
+Objects are a non-ordered data structure that can hold zero to multiple items. Objects used named string indexes to identify properties. The properties can hold any type of item. The properties are name value pairs. Objects can have get, set, constructor and custom methods. Methods are stored as a property of the object.
 
 Object initialization:
 ```javascript
+const testObj = {type: 'someString', price: 400, colors: []};
+```
+
+Accessing properties:
+![](https://user-images.githubusercontent.com/80274113/219252019-06c74d81-e5c2-41ad-8ed8-d3befba384e9.png)
+
+Calling an object method:
+```javascript
+testObj.methodToCall();
 ```
 
 Reference: https://www.w3schools.com/js/js_objects.asp
