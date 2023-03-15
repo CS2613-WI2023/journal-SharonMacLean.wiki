@@ -2,7 +2,7 @@
 
 ## [Python](Python)
 ## [Javascript](Javascript)
-## Racket
+## [Racket](Racket)
 ## Matlab/Octave
 
 
