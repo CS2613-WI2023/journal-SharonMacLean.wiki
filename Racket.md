@@ -47,6 +47,15 @@ The following definition form binds a function to a value.
     (* x x))
 ```
 
+## Changing a variable value
+
+The value of a variable can be changed using set! The result of the expression is stored in the variable.
+
+```
+(set! id expr)
+(set! petAge (* 365 15))
+```
+
 ## Print output:
 
 The display function can be used to print output to the terminal:
@@ -54,6 +63,23 @@ The display function can be used to print output to the terminal:
 ```
 (display 0.5)
 ```
+
+## Expression Structure
+
+Racket uses parentheses to separate expressions. 
+
+## Order of terms:
+
+Operators must be written before their operands. This is called prefix notation. Most other popular languages use infix notation, where the operator is placed between the operands.
+
+Racket prefix notation is shown below:
+
+```
+(+ 10 5)
+(/ 10 5)
+```
+
+Reference: [CS Wellesley](https://cs.wellesley.edu/~cs251/s20/topics/racket.html)
 
 ## Function Return Value:
 
@@ -92,6 +118,14 @@ References:
 
 
 # Supported Paradigms
+
+## Programming Paradigms:
+
+Racket is a functional programming language (code is based on small functions). 
+
+While not explored in this course, Racket also supports object-oriented programming.
+
+References: [Felleisen](https://felleisen.org/matthias/Class/programming-with-class/#:~:text=While%20Racket%20originated%20in%20the,%2C%20object%2Doriented%20programming%20language.)
 
 ## Types:
 
