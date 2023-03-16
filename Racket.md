@@ -85,7 +85,7 @@ Reference: [CS Wellesley](https://cs.wellesley.edu/~cs251/s20/topics/racket.html
 
 The last expression in a function is the return value from a function.
 
-Conditional Evaluation: 
+## Conditional Evaluation: 
 
 Racket implements the if-else structure with the following syntax:
 
@@ -116,6 +116,43 @@ References:
 * [Racket Doc: Conditionals](https://docs.racket-lang.org/reference/if.html)
 * [Racket Doc: Begin](https://docs.racket-lang.org/reference/begin.html)
 
+# Data Structures and Libraries
+
+## Data Structures
+
+### Pairs
+
+A pair is a data structure that contains two values.
+
+### Lists
+
+A list is a sequence of pairs that is recursively defined. A list is an ordered data structure that can hold zero to multiple items. Lists in racket are made from linked pairs. The items do not have to be unique and do not have to be the same type. The item can be another list to create multiple dimensional lists.
+
+The index begins at 0.
+
+Array initialization: The list function causes a list to be evaluated as data instead of code.
+
+```
+(define empty-list '())
+(define number-list (list 1 2 3 4))
+```
+Some built-in array methods:
+
+```
+(length testList)         ; length of list
+(list-ref testList pos)   ; returns element at index pos of list
+(append list1 list2)      ; combines the two lists
+```
+
+Some list iteration options:
+```
+(map proc testList)       ; applies proc to all elements of testList
+(filter proc testList)    ; returns list where elements with negative proc result are excluded.
+```
+
+References:
+* [Racket Doc: Lists](https://docs.racket-lang.org/reference/pairs.html)
+* [Beautiful Racket: Lists](https://beautifulracket.com/explainer/lists.html)
 
 # Supported Paradigms
 
