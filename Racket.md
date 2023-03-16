@@ -111,6 +111,17 @@ To include multiple expressions in a conditional expression, they must be wrappe
     x)
 ```
 
+## Switch Case
+
+A switch case can be implemented with the following syntax:
+
+```
+(case testVal
+  [(val1) expr1]
+  [(val2) expr2]
+  [else expr]
+```
+
 References: 
 * [Waterloo](https://cs.uwaterloo.ca/~plragde/flaneries/TYR/Basics.html#%28part._.Getting_started%29)
 * [Racket Doc: Conditionals](https://docs.racket-lang.org/reference/if.html)
