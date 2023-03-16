@@ -47,7 +47,36 @@ The following definition form binds a function to a value.
     (* x x))
 ```
 
-References: [Waterloo](https://cs.uwaterloo.ca/~plragde/flaneries/TYR/Basics.html#%28part._.Getting_started%29)
+## Print output:
+
+The display function can be used to print output to the terminal:
+
+```
+(display 0.5)
+```
+
+Conditional Evaluation: 
+
+Racket implements the if-else structure with the following syntax:
+
+```
+(if test-expr then-expr else-expr)
+```
+
+Both the then-expr and else-expr are mandatory. A missing expression results in a compile expression.
+
+If you only want one conditional expression or multiple conditional expressions, then the cond syntax is more suitable. The cond expression allows 1:M expressions so is more flexible.
+
+```
+(cond 
+    [test-expr then-body ...+]
+    [else then-body ...+])
+```
+
+References: 
+* [Waterloo](https://cs.uwaterloo.ca/~plragde/flaneries/TYR/Basics.html#%28part._.Getting_started%29)
+* [Racket Doc: Conditionals](https://docs.racket-lang.org/reference/if.html)
+
 
 # Supported Paradigms
 
