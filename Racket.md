@@ -16,7 +16,21 @@ The following will select slideshow:
 
 References: [Waterloo](https://cs.uwaterloo.ca/~plragde/flaneries/TYR/)
 
-Variable Definition:
+# Syntax & Semantics
+
+## Comments
+
+Single line comments are created with: ``` ; text ```. Multi-line comments are created with:
+
+```
+#| text ...
+   text ...
+|#
+```
+
+References: [Waterloo](https://cs.uwaterloo.ca/~plragde/flaneries/TYR/Basics.html#%28part._.Getting_started%29)
+
+## Variable Definition:
 
 The following definition form binds a name to a value. 
 
@@ -24,12 +38,14 @@ The following definition form binds a name to a value.
 (define x 3)
 ```
 
-The following definition form bins a function to a value.
+The following definition form binds a function to a value.
 
 ```
 (define (square x) 
     (* x x))
 ```
+
+References: [Waterloo](https://cs.uwaterloo.ca/~plragde/flaneries/TYR/Basics.html#%28part._.Getting_started%29)
 
 # Supported Paradigms
 
