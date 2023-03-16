@@ -149,6 +149,16 @@ Some list iteration options:
 (map proc testList)       ; applies proc to all elements of testList
 (filter proc testList)    ; returns list where elements with negative proc result are excluded.
 ```
+## Libraries
+
+### File input
+
+A file can be read as input using the following syntax:
+
+```
+(define input (open-input-file "exampleFile.txt"))
+(define firstLine (read input))
+```
 
 References:
 * [Racket Doc: Lists](https://docs.racket-lang.org/reference/pairs.html)
