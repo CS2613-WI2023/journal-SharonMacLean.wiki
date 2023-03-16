@@ -18,6 +18,10 @@ References: [Waterloo](https://cs.uwaterloo.ca/~plragde/flaneries/TYR/)
 
 # Syntax & Semantics
 
+Racket is case sensitive. 
+
+Hyphens are used to separate words in variable and function identifiers instead of camelCase, ex: ``` function-name-example ```
+
 ## Comments
 
 Single line comments are created with: ``` ; text ```. Multi-line comments are created with:
@@ -27,8 +31,6 @@ Single line comments are created with: ``` ; text ```. Multi-line comments are c
    text ...
 |#
 ```
-
-References: [Waterloo](https://cs.uwaterloo.ca/~plragde/flaneries/TYR/Basics.html#%28part._.Getting_started%29)
 
 ## Variable Definition:
 
