@@ -55,6 +55,10 @@ The display function can be used to print output to the terminal:
 (display 0.5)
 ```
 
+## Function Return Value:
+
+The last expression in a function is the return value from a function.
+
 Conditional Evaluation: 
 
 Racket implements the if-else structure with the following syntax:
@@ -73,9 +77,18 @@ If you only want one conditional expression or multiple conditional expressions,
     [else then-body ...+])
 ```
 
+To include multiple expressions in a conditional expression, they must be wrapped in a begin or let statement. 
+
+```
+(begin
+    (define x 10)
+    x)
+```
+
 References: 
 * [Waterloo](https://cs.uwaterloo.ca/~plragde/flaneries/TYR/Basics.html#%28part._.Getting_started%29)
 * [Racket Doc: Conditionals](https://docs.racket-lang.org/reference/if.html)
+* [Racket Doc: Begin](https://docs.racket-lang.org/reference/begin.html)
 
 
 # Supported Paradigms
