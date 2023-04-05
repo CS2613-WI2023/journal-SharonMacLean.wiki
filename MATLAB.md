@@ -22,7 +22,8 @@ Variables that hold a count of items should start with the letter n (eg. nApples
 
 Function names should be lowercase.
 
-References: * [Mathworks Variable Names](https://www.mathworks.com/help/matlab/matlab_prog/variable-names.html)
+References: 
+* [Mathworks Variable Names](https://www.mathworks.com/help/matlab/matlab_prog/variable-names.html)
 * [Google MATLAB Naming Conventions](https://sites.google.com/site/matlabstyleguidelines/naming-conventions/variables)
 
 ## Variables
@@ -36,13 +37,13 @@ Variables are initialized and reassigned values using "=".
    x = 10  % reassign value
 ```
 
-References: * [Tutorials Point Variables](https://www.tutorialspoint.com/matlab/matlab_variables.htm)
+Reference: [Tutorials Point Variables](https://www.tutorialspoint.com/matlab/matlab_variables.htm)
 
 ## Semicolons
 
 Semicolons at the end of a statement are optional. The result of a statement is output to the Command Window when there is no semicolon at the end. Adding a semicolon at the end hides this output.
 
-References: * [Mathworks Semicolons](https://www.tutorialspoint.com/matlab/matlab_syntax.htm)
+Reference: [Mathworks Semicolons](https://www.tutorialspoint.com/matlab/matlab_syntax.htm)
 
 ## Comments:
 
