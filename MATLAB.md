@@ -47,7 +47,7 @@ Reference: [Mathworks Semicolons](https://www.tutorialspoint.com/matlab/matlab_s
 
 ## Comments:
 
-Single line comments are created with: `% text`.
+Single line comments are created with the % character: `% text`.
 
 Multi line comments are created with %{ and %}. 
 ```MATLAB
