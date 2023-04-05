@@ -3,6 +3,6 @@
 ## [Python](Python)
 ## [Javascript](Javascript)
 ## [Racket](Racket)
-## [Matlab](Octave)
+## [Matlab](MATLAB)
 
 
