@@ -6,6 +6,28 @@ MATLAB was used by 5.8% of respondents on the Most Popular Technologies survey c
 
 MATLAB has extensive built-in support for matrix mathematics. It is commonly used by engineers and scientists due to it's low learning curve and extensive libraries. Included MATLAB libraries and packages cover topics such as robotics, signal processing, controls, machine learning and aircraft design. 
 
+# Syntax & Semantics
+
+## Comments:
+
+Single line comments are created with: `% text`.
+
+Multi line comments are created with %{ and %}. 
+```MATLAB
+%{
+   text....
+   text...
+}%
+```
+
+Reference: [Mathworks Comments](https://www.mathworks.com/help/matlab/matlab_prog/comments.html)
+
+## Sections:
+
+MATLAB files can be broken into sections using %%. The entire file can be executed at once, or a single section can be executed.
+
+Reference: [Mathworks Sections](https://www.mathworks.com/help/matlab/matlab_prog/create-and-run-sections.html)
+
 # Supported Paradigms
 
 ## Programming Paradigms:
