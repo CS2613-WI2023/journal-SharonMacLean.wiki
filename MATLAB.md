@@ -8,6 +8,26 @@ MATLAB has extensive built-in support for matrix mathematics. It is commonly use
 
 # Syntax & Semantics
 
+## Semicolons
+
+Semicolons at the end of a statement are optional. The result of a statement is output to the Command Window when there is no semicolon at the end. Adding a semicolon at the end hides this output.
+
+Reference: [Mathworks Semicolons](https://www.tutorialspoint.com/matlab/matlab_syntax.htm)
+
+## Comments:
+
+Single line comments are created with the % character: `% text`.
+
+Multi line comments are created with %{ and %}. 
+```MATLAB
+%{
+   text....
+   text...
+}%
+```
+
+Reference: [Mathworks Comments](https://www.mathworks.com/help/matlab/matlab_prog/comments.html)
+
 ## Naming Conventions
 
 MATLAB is case sensitive. 
@@ -39,25 +59,21 @@ Variables are initialized and reassigned values using "=".
 
 Reference: [Tutorials Point Variables](https://www.tutorialspoint.com/matlab/matlab_variables.htm)
 
-## Semicolons
+## Functions:
 
-Semicolons at the end of a statement are optional. The result of a statement is output to the Command Window when there is no semicolon at the end. Adding a semicolon at the end hides this output.
+MATLAB functions can take many 0 to many input arguments and can return 0 to many output arguments.
 
-Reference: [Mathworks Semicolons](https://www.tutorialspoint.com/matlab/matlab_syntax.htm)
-
-## Comments:
-
-Single line comments are created with the % character: `% text`.
-
-Multi line comments are created with %{ and %}. 
-```MATLAB
-%{
-   text....
-   text...
-}%
+```
+  function [out1,out2, ..., outN] = myfun(in1,in2,in3, ..., inN)
 ```
 
-Reference: [Mathworks Comments](https://www.mathworks.com/help/matlab/matlab_prog/comments.html)
+The function can be called as shown:
+```
+myfun(in1,in2,in3, ..., inN)    % result is stored in the reserved ans variable
+[out1,out2, ..., outN] = myfun(in1,in2,in3, ..., inN)  % function results are saved to local variables
+```
+
+Reference: [TutorialsPoint Functions](https://www.tutorialspoint.com/matlab/matlab_functions.htm)
 
 ## Sections:
 
