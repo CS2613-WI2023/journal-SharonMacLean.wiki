@@ -8,6 +8,29 @@ MATLAB has extensive built-in support for matrix mathematics. It is commonly use
 
 # Syntax & Semantics
 
+## Naming Conventions
+
+MATLAB is case sensitive. 
+
+Variable names must begin with a letter. They can contain digits and underscores. The recommend naming convention for variables is camelCase.
+
+However, constants should be in all caps with underscores for separation.
+
+Variable names have higher precedence than function names.
+
+Variables that hold a count of items should start with the letter n (eg. nApples).
+
+Function names should be lowercase.
+
+References: * [Mathworks Variable Names](https://www.mathworks.com/help/matlab/matlab_prog/variable-names.html)
+* [Google MATLAB Naming Conventions](https://sites.google.com/site/matlabstyleguidelines/naming-conventions/variables)
+
+## Semicolons
+
+Semicolons at the end of a statement are optional. The result of a statement is output to the Command Window when there is no semicolon at the end. Adding a semicolon at the end hides this output.
+
+References: * [Mathworks Semicolons](References: * [Mathworks Variable Names](https://www.mathworks.com/help/matlab/matlab_prog/variable-names.html))
+
 ## Comments:
 
 Single line comments are created with: `% text`.
@@ -27,6 +50,16 @@ Reference: [Mathworks Comments](https://www.mathworks.com/help/matlab/matlab_pro
 MATLAB files can be broken into sections using %%. The entire file can be executed at once, or a single section can be executed.
 
 Reference: [Mathworks Sections](https://www.mathworks.com/help/matlab/matlab_prog/create-and-run-sections.html)
+
+# Resetting
+
+MATLAB retains variable values from previous executions until a new execution overwrites them. The keyword `clear` removes all variables in the current workspace.  
+
+The keyword `clc` clears output in the Command Window.
+
+Reference: 
+* [Mathworks clear](https://www.mathworks.com/help/matlab/ref/clear.html)
+* [Mathworks clc](https://www.mathworks.com/help/matlab/ref/clc.html)
 
 # Supported Paradigms
 
