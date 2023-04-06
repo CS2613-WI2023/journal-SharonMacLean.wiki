@@ -1,3 +1,7 @@
+# Name Meaning
+
+The name MATLAB originates from Matrix Laboratory.
+
 # Popularity
 
 MATLAB was used by 5.8% of respondents on the Most Popular Technologies survey conducted by StackOverflow  ([StackOverflow Survey](https://insights.stackoverflow.com/survey/2018/)).
@@ -81,7 +85,7 @@ MATLAB files can be broken into sections using %%. The entire file can be execut
 
 Reference: [Mathworks Sections](https://www.mathworks.com/help/matlab/matlab_prog/create-and-run-sections.html)
 
-# Resetting
+## Resetting
 
 MATLAB retains variable values from previous executions until a new execution overwrites them. The keyword `clear` removes all variables in the current workspace.  
 
@@ -95,7 +99,7 @@ Reference:
 
 ## Programming Paradigms:
 
-Javascript supports multiple paradigms.
+MATLAB supports multiple paradigms.
 
 Declarative:
 1. Functional Programming
@@ -104,32 +108,30 @@ Imperative:
 1. Procedural Programming
 2. Object Oriented Programming
     * code based on objects classes/instances
-    * single inheritance is supported ([Mozilla])(https://developer.mozilla.org/en-US/docs/Web/JavaScript/Inheritance_and_the_prototype_chain).
-         * objects can inherit from another object called a prototype. 
-         * an object can only link to a single prototype object.
-         * a prototype chain is formed when a prototype object links to another prototype object. The original object in the chain has a link value of null.
-         * prototype links can change at runtime
-
-References: 
-* https://dev.to/alamin__yusuf/paradigms-in-javascript-1m31
-* https://iq.js.org/questions/javascript/javascript-programming-paradigms
+    * single inheritance and multiple inheritance
+    
+Reference: [CDSLab](https://www.cdslab.org/matlab/notes/preliminary-foundations/matlab-for-beginners/index.html)
 
 ## Types:
 
-Javascript is a weakly dynamically typed language.
-* Dynamically typed: The programmer does not need to declare a type when creating a variable. The variable type is determined at run time by the type of the value assigned to it. The variable type can also change.
+MATLAB is a weakly dynamically typed language.
+* Dynamically typed: The programmer does not need to declare a type when creating a variable. The variable type is determined at run time by the type of the value assigned to it. The variable type can also change. When a new value is assigned to a variable, the memory allocated to the variable is adjusted if necessary.
 
-Typescript is a variation that is statically typed (data types are checked before program execution).
+All variables are an array in MATLAB.
 
 References:
-* https://dev.to/kozlovzxc/js-interview-in-2-minutes-static-vs-dynamic-typing-2d5k
+* [Mathworks MATLAB vs Other OO languages](https://www.mathworks.com/help/matlab/matlab_oop/matlab-vs-other-oo-languages.html)
+* [Princeton MATLAB](https://introcs.cs.princeton.edu/java/11matlab/)
 
 ## Passing variables:
 
 Function arguments are passed by value. Changes to an argument does not change the parameter's original value. 
 
-Objects act like they are passed by reference. Changes to an object property change the property's original value.
+MATLAB uses copy on write for efficiency.
+
+Handle objects/classes acts like they are passed by reference.
 
 References: 
-* [w3schools](https://www.w3schools.com/js/js_function_parameters.asp)
-https://www.javascripttutorial.net/javascript-pass-by-value/#:~:text=In%20JavaScript%2C%20all%20function%20arguments,variables%20outside%20of%20the%20function.
+* [Mathworks Data Copies](https://www.mathworks.com/help/matlab/matlab_prog/avoid-unnecessary-copies-of-data.html)
+* [Mathworks Answers](https://www.mathworks.com/matlabcentral/answers/96960-does-matlab-pass-parameters-using-call-by-value-or-call-by-reference)
+* [Princeton MATLAB](https://introcs.cs.princeton.edu/java/11matlab/)
