@@ -166,5 +166,5 @@ References:
 * [Mathworks Calling Mathworks from Another Language](https://www.mathworks.com/products/matlab/matlab-and-other-programming-languages.html)
 * [Mathworks Integrate with External Languages](https://www.mathworks.com/help/matlab/matlab_external/integrate-matlab-with-external-programming-languages-and-systems.html)
 
-MATLAB interfaces well with hardware. Add on packages are available for working with Arduino, Bluetooth, etc ([Mathworks Hardware](https://www.mathworks.com/company/newsletters/articles/configuring-and-controlling-external-hardware-in-matlab.html), [Mathworks Hardware Comm.](https://www.mathworks.com/help/matlab/hardware-network-comm.html). 
+MATLAB interfaces well with hardware. Add on packages are available for working with Arduino, Bluetooth, etc ([Mathworks Hardware](https://www.mathworks.com/company/newsletters/articles/configuring-and-controlling-external-hardware-in-matlab.html), [Mathworks Hardware Comm.](https://www.mathworks.com/help/matlab/hardware-network-comm.html)). 
 
