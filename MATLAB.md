@@ -127,8 +127,6 @@ References:
 
 Function arguments are passed by value. Changes to an argument does not change the parameter's original value. 
 
-MATLAB uses copy on write for efficiency.
-
 Handle objects/classes acts like they are passed by reference.
 
 References: 
@@ -151,5 +149,21 @@ Reference: [CDS Lab](https://www.cdslab.org/matlab/notes/preliminary-foundations
 MATLAB is primarily a scripting language. As stated above, it doesn't need compilation.
 
 Reference: [Stack Overflow](https://stackoverflow.com/questions/17253545/scripting-language-vs-programming-language)
+
+## Memory
+
+MATLAB does not provide direct access to memory. 
+
+MATLAB stores arrays in memory contiguously. If there is not enough space for a larger array at the original memory location, MATLAB finds a new memory location that can fit the array contiguously and stores it there.
+
+MATLAB uses copy on write for efficiency. At first, only the array reference is copied. When either array is modified, then MATLAB allocates, copies and modifies the new array. More detail can be found here: [Mathworks Memory Allocation](https://www.mathworks.com/help/matlab/matlab_prog/memory-allocation.html)
+
+## Interfacing 
+
+MATLAB interfaces well with hardware. Add on packages are available for working with Arduino, Bluetooth, etc ([Mathworks Hardware](https://www.mathworks.com/company/newsletters/articles/configuring-and-controlling-external-hardware-in-matlab.html), [Mathworks Hardware Comm.](https://www.mathworks.com/help/matlab/hardware-network-comm.html). 
+
+References:
+* [Mathworks Memory Allocation](https://www.mathworks.com/help/matlab/matlab_prog/memory-allocation.html)
+* [Princeton MATLAB](https://introcs.cs.princeton.edu/java/11matlab/)
 
 
