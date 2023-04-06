@@ -1,6 +1,6 @@
 # Name Meaning
 
-The name MATLAB originates from Matrix Laboratory.
+The name MATLAB originates from Matrix Laboratory [MATLAB Wikipedia](https://en.wikipedia.org/wiki/MATLAB#:~:text=MATLAB%20(an%20abbreviation%20of%20%22MATrix,computing%20environment%20developed%20by%20MathWorks.).
 
 # Popularity
 
