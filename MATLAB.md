@@ -135,3 +135,21 @@ References:
 * [Mathworks Data Copies](https://www.mathworks.com/help/matlab/matlab_prog/avoid-unnecessary-copies-of-data.html)
 * [Mathworks Answers](https://www.mathworks.com/matlabcentral/answers/96960-does-matlab-pass-parameters-using-call-by-value-or-call-by-reference)
 * [Princeton MATLAB](https://introcs.cs.princeton.edu/java/11matlab/)
+
+# Under the Hood
+
+## Interpreted or Compiled?
+
+MATLAB is interpreted by default. 
+
+A compiler toolkit is available for compiling MATLAB code, the code can later be run on a device without MATLAB.
+
+Reference: [CDS Lab](https://www.cdslab.org/matlab/notes/preliminary-foundations/matlab-for-beginners/index.html)
+
+## Script or Program?
+
+MATLAB is primarily a scripting language. As stated above, it doesn't need compilation.
+
+Reference: [Stack Overflow](https://stackoverflow.com/questions/17253545/scripting-language-vs-programming-language)
+
+
